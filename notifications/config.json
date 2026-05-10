@@ -1,0 +1,19 @@
+{
+    "base": {
+      "logo": "",
+      "project": "stv-public",
+      "environment": "dev",
+      "comment": "Прогон автотесто UI и API",
+      "reportLink": "",
+      "language": "en",
+      "allureFolder": "allure-report",
+      "enableChart": true,
+      "enableSuitesPublishing": false,
+      "customData": {}
+    },
+    "telegram": {
+      "token": "${process.env.TG_TOKEN}",
+      "chat": "${process.env.TG_CHAT}",
+      "replyTo": ""
+    }
+  }
